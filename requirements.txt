@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+matplotlib
+scikit-learn
+textblob
+python-docx
+fpdf
+emoji
+openai
+openpyxl
